@@ -74,7 +74,7 @@ PRESET_HELP = {
 ASSUMPTIONS_MARKDOWN = """**Annahmen**
 - Ein Depot, beliebig viele gleiche Fahrzeuge (die Flottengrenze fehlt), euklidische und symmetrische Entfernungen, keine Zeitfenster; jeder Kunde wird genau einmal von einem Fahrzeug bedient, seine Nachfrage ist nicht teilbar.
 - Alles ist simuliert: Karten aus Zufallszahlen, kein Straßennetz, keine echten Aufträge.
-- „Sweep“ meint die Fassung mit Winkelfolge um das Depot, „Füllen bis voll“ als Schnitt und einem Startkunden (beide Richtungen); das Depot bestimmt den Winkel, ein Kunde auf dem Depot hat per Setzung den Winkel 0. Das Verfahren ist nach Sekundärquellen übernommen (Gillett und Miller, 1974), nicht an der Originalarbeit geprüft.
+- „Sweep“ meint die Fassung mit Winkelfolge um das Depot, „Füllen bis voll“ als Schnitt und einem Startkunden (beide Richtungen); das Depot bestimmt den Winkel, ein Kunde auf dem Depot hat per Setzung den Winkel 0. Das Verfahren ist nach Sekundärquellen übernommen (Gillett und Miller, 1974), nicht an der Originalarbeit geprüft. Nach der Beschreibung bei Sathe (1977) tauscht das Original zusätzlich Kunden zwischen aufeinanderfolgenden Routen; diesen Schritt baut die Demo nicht.
 - „Rundreise je Cluster“ meint die kürzeste Rundreise durch das Depot und alle Kunden des Clusters: exakt bis 12 Kunden, darüber eine Heuristik (2-opt und Or-opt ab der Winkelfolge, nie unter der kürzesten Rundreise). Savings und Einfügen nach Split bekommen für den Vergleich dieselbe Regel („+ Rundreise“).
 
 **Grenzen**
